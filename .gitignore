@@ -1,0 +1,16 @@
+# --- BioVest Project Ignore List ---
+
+# Ignore the virtual environment (VERY IMPORTANT)
+mp_env/
+venv/
+env/
+
+# Ignore local databases (Privacy)
+*.db
+
+# Ignore large model weights
+*.pt
+
+# Ignore Python cache
+__pycache__/
+.ipynb_checkpoints/

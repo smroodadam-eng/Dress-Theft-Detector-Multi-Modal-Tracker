@@ -1,0 +1,11 @@
+# Core Computer Vision & AI
+ultralytics
+face_recognition
+opencv-python
+
+# Data Handling & Math
+numpy
+dlib
+
+# Optional but recommended for Jupyter/Database handling
+ipykernel
